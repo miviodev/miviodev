@@ -1,16 +1,16 @@
-## Hi there 👋
+# Всем привет!
+Я 14 летний школьник родом из Крыма, люблю создавать различные программы, игры и другой софт. Пока у меня не очень много проектов, но пока активно поддерживаю только:
 
-<!--
-**miviodev/miviodev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+ - **quiet** - программа позволяющая скрыть ненужные логи, выводя только ошибки.
+ 
+Так-же я пытаюсь изучать разные языки программирования, например:
 
-Here are some ideas to get you started:
+<img src="https://raw.githubusercontent.com/get-icon/geticon/fc0f660daee147afb4a56c64e12bde6486b73e39/icons/rust.svg" alt="Rust" width="41px" height="41px">
+<img src="https://raw.githubusercontent.com/get-icon/geticon/fc0f660daee147afb4a56c64e12bde6486b73e39/icons/c-plusplus.svg" alt="C++" width="41px" height="41px">
+<img src="https://raw.githubusercontent.com/get-icon/geticon/fc0f660daee147afb4a56c64e12bde6486b73e39/icons/php.svg" alt="PHP" width="41px" height="41px">
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+В основном я работаю с backend, так как не очень люблю делать дизайн.
+
+
+
+
